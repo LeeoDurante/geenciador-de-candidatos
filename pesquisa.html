@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gerenciador de Currículos - Pesquisa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+       <img src="./img/logo.png" alt="Logo da Empresa" id="logo-img">
+      </div>
+      <nav class="nav-actions">
+        <a href="index.html">Cadastro</a>
+        <a href="pesquisa.html">Pesquisa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Pesquisar Profissionais</h1>
+
+      <div class="search-controls">
+        <input id="buscar" type="text" class="form-control" placeholder="Buscar por nome, função ou área..." />
+        <label class="pcd-inline"><input id="filtroPCD" type="checkbox" /> Apenas PCD</label>
+      </div>
+
+      <ul id="lista" class="results-list"></ul>
+
+      <a class="btn-outline" href="index.html">Voltar ao Cadastro</a>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/pesquisa.js"></script>
+</body>
+</html>

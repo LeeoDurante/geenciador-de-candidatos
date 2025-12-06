@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gerenciador de Currículos - Cadastro</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div class="logo">
+       
+        <img src="./img/logo.png" alt="Logo da Empresa" id="logo-img">
+      </div>
+      <nav class="nav-actions">
+        <a href="index.html">Cadastro</a>
+        <a href="pesquisa.html">Pesquisa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h1>Cadastro de Profissionais</h1>
+
+      <form id="formCadastro" class="form-grid">
+        <div>
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" class="form-control" required />
+        </div>
+
+        <div>
+          <label for="area">Área</label>
+          <input id="area" type="text" class="form-control" required />
+        </div>
+
+        <div>
+          <label for="funcao">Função</label>
+          <input id="funcao" type="text" class="form-control" required />
+        </div>
+
+        <div>
+          <label for="linkedin">Link do LinkedIn</label>
+          <input id="linkedin" type="url" class="form-control" placeholder="https://www.linkedin.com/in/username" required />
+        </div>
+
+        <div class="pcd-field">
+          <input id="pcd" type="checkbox" />
+          <label for="pcd">PCD</label>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">Salvar</button>
+          <a class="btn-outline" href="pesquisa.html">Ir para Pesquisa</a>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="js/storage.js"></script>
+  <script src="js/cadastro.js"></script>
+</body>
+</html>
